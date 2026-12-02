@@ -5,8 +5,8 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: "#6366f1",
-        accent: "#8b5cf6",
+        primary: "rgb(var(--primary-rgb) / <alpha-value>)",
+        accent: "rgb(var(--accent-rgb) / <alpha-value>)",
         dark: { bg: "#0a0a0f", card: "#16161f", border: "#26263a" },
         light: { bg: "#f8fafc", card: "#ffffff", border: "#e2e8f0" },
       },

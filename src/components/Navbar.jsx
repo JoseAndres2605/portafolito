@@ -36,7 +36,7 @@ export default function Navbar() {
       className={"fixed top-0 w-full z-50 transition-all duration-300 " +
         (scrolled
           ? "bg-light-card/80 dark:bg-dark-card/80 backdrop-blur-lg shadow-lg"
-          : "bg-transparent")}
+          : "bg-transparent") + (scrolled ? " border-b border-light-border/50 dark:border-dark-border/50" : "")}
     >
       <div className="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
         <a
@@ -59,15 +59,30 @@ export default function Navbar() {
               >
                 {t(`nav.${l.key}`)}
                 {isActive && (
-                  <motion.span
-                    layoutId="active-indicator"
-                    className="absolute -bottom-1 left-0 right-0 h-0.5 bg-gradient-to-r from-primary to-accent rounded-full"
-                  />
+                  <>
+                <>
+                <motion.span
+                  layoutId="active-indicator"
+                  className="absolute -bottom-1 left-0 right-0 h-0.5 bg-gradient-to-r from-primary to-accent rounded-full"
+                />
+                <motion.span
+                  layoutId="active-dot"
+                  className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-primary"
+                />
+              </>
+                <motion.span
+                  layoutId="active-dot"
+                  className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-primary"
+                />
+              </>
                 )}
               </a>
             );
           })}
           <LanguageSwitcher />
+          <kbd className="hidden xl:flex items-center gap-1 px-2 py-1 rounded-md bg-light-border dark:bg-dark-border text-[10px] font-mono text-slate-500">
+            ⌘K
+          </kbd>
           <button
             onClick={toggleTheme}
             className="p-2 rounded-lg bg-primary/10 hover:bg-primary/20 transition-colors"

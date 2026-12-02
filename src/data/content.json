@@ -1,0 +1,336 @@
+{
+  "perfil": {
+    "nombre": "José Andrés",
+    "nombreCompleto": "José Andrés Pérez",
+    "rol": "Full Stack Developer",
+    "bio": "Construyo aplicaciones web modernas, rápidas y con buena UX.",
+    "ubicacion": "Colombia",
+    "disponible": true,
+    "github": "joseandresdev",
+    "linkedin": "joseandresdev",
+    "email": "tu@email.com"
+  },
+  "hero": {
+    "greeting": "¡Hola! Soy",
+    "greetingEn": "Hi! I'm",
+    "roles": [
+      "Full Stack Developer",
+      "Frontend Engineer",
+      "Backend Developer",
+      "Problem Solver"
+    ],
+    "rolesEn": [
+      "Full Stack Developer",
+      "Frontend Engineer",
+      "Backend Developer",
+      "Problem Solver"
+    ],
+    "bioEn": "I build modern, fast web apps with great UX.",
+    "projectsBtn": "Ver proyectos",
+    "projectsBtnEn": "See projects",
+    "contactBtn": "Contactame",
+    "contactBtnEn": "Contact me"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "subtitle": "Un poco sobre quién soy y cómo trabajo",
+    "paragraphs": [
+      "Soy desarrollador full stack apasionado por crear experiencias web que se sientan rápidas y naturales. Me gusta resolver problemas reales con código limpio y buen diseño.",
+      "Cuando no estoy programando, estoy aprendiendo nuevas tecnologías, contribuyendo a open source o experimentando con side projects."
+    ],
+    "highlights": [
+      {
+        "title": "Código limpio",
+        "desc": "Escribo código mantenible, testeable y escalable.",
+        "icon": "FaCode"
+      },
+      {
+        "title": "Performance",
+        "desc": "Optimizo cada milisegundo para una UX fluida.",
+        "icon": "FaRocket"
+      },
+      {
+        "title": "Producto",
+        "desc": "Pienso en el usuario final, no solo en la feature.",
+        "icon": "FaLightbulb"
+      }
+    ]
+  },
+  "stats": [
+    {
+      "label": "Años de experiencia",
+      "value": 3,
+      "suffix": "+",
+      "icon": "FaCode"
+    },
+    {
+      "label": "Proyectos completados",
+      "value": 25,
+      "suffix": "+",
+      "icon": "FaProjectDiagram"
+    },
+    {
+      "label": "Clientes felices",
+      "value": 15,
+      "suffix": "+",
+      "icon": "FaUsers"
+    },
+    {
+      "label": "Cafés tomados",
+      "value": 999,
+      "suffix": "+",
+      "icon": "FaCoffee"
+    }
+  ],
+  "skills": [
+    {
+      "name": "React",
+      "icon": "FaReact",
+      "color": "#61DAFB"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "SiJavascript",
+      "color": "#F7DF1E"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "SiTypescript",
+      "color": "#3178C6"
+    },
+    {
+      "name": "Node.js",
+      "icon": "FaNodeJs",
+      "color": "#339933"
+    },
+    {
+      "name": "Express",
+      "icon": "SiExpress",
+      "color": "#888888"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "SiMongodb",
+      "color": "#47A248"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "SiPostgresql",
+      "color": "#336791"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "SiTailwindcss",
+      "color": "#06B6D4"
+    },
+    {
+      "name": "HTML5",
+      "icon": "FaHtml5",
+      "color": "#E34F26"
+    },
+    {
+      "name": "CSS3",
+      "icon": "FaCss3Alt",
+      "color": "#1572B6"
+    },
+    {
+      "name": "Python",
+      "icon": "FaPython",
+      "color": "#3776AB"
+    },
+    {
+      "name": "Git",
+      "icon": "FaGitAlt",
+      "color": "#F05032"
+    },
+    {
+      "name": "Docker",
+      "icon": "FaDocker",
+      "color": "#2496ED"
+    },
+    {
+      "name": "AWS",
+      "icon": "FaAws",
+      "color": "#FF9900"
+    }
+  ],
+  "marquee": [
+    {
+      "name": "React",
+      "icon": "FaReact",
+      "color": "#61DAFB"
+    },
+    {
+      "name": "Next.js",
+      "icon": "SiNextdotjs",
+      "color": "#000000"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "SiTypescript",
+      "color": "#3178C6"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "SiJavascript",
+      "color": "#F7DF1E"
+    },
+    {
+      "name": "Node.js",
+      "icon": "FaNodeJs",
+      "color": "#339933"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "SiTailwindcss",
+      "color": "#06B6D4"
+    },
+    {
+      "name": "Docker",
+      "icon": "FaDocker",
+      "color": "#2496ED"
+    },
+    {
+      "name": "AWS",
+      "icon": "FaAws",
+      "color": "#FF9900"
+    },
+    {
+      "name": "Git",
+      "icon": "FaGitAlt",
+      "color": "#F05032"
+    },
+    {
+      "name": "Vite",
+      "icon": "SiVite",
+      "color": "#646CFF"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Proyecto Uno",
+      "desc": "App web para gestionar tareas con autenticación y colaboración en tiempo real.",
+      "tech": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "category": "Full Stack",
+      "image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=800",
+      "github": "https://github.com/joseandresdev/proyecto1",
+      "demo": "https://proyecto1.com"
+    },
+    {
+      "title": "Proyecto Dos",
+      "desc": "Dashboard analítico con gráficos interactivos y visualización de datos en vivo.",
+      "tech": [
+        "React",
+        "D3.js",
+        "Tailwind"
+      ],
+      "category": "Frontend",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800",
+      "github": "https://github.com/joseandresdev/proyecto2",
+      "demo": "https://proyecto2.com"
+    },
+    {
+      "title": "Proyecto Tres",
+      "desc": "API RESTful con autenticación JWT, rate limiting y documentación Swagger.",
+      "tech": [
+        "Node.js",
+        "Express",
+        "PostgreSQL"
+      ],
+      "category": "Backend",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800",
+      "github": "https://github.com/joseandresdev/proyecto3",
+      "demo": "https://proyecto3.com"
+    }
+  ],
+  "experience": [
+    {
+      "type": "work",
+      "title": "Desarrollador Full Stack",
+      "company": "Empresa Actual",
+      "period": "2023 — Presente",
+      "desc": "Desarrollo de aplicaciones web con React y Node.js."
+    },
+    {
+      "type": "work",
+      "title": "Frontend Developer",
+      "company": "Empresa Anterior",
+      "period": "2021 — 2023",
+      "desc": "Construí interfaces con React, mejoré la performance en 40%."
+    },
+    {
+      "type": "edu",
+      "title": "Ingeniería en Sistemas",
+      "company": "Tu Universidad",
+      "period": "2017 — 2021",
+      "desc": "Graduado con honores."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Cliente Uno",
+      "role": "CTO @ Empresa X",
+      "text": "Trabajar con él fue un antes y un después. Entregó antes de tiempo y con calidad impecable.",
+      "rating": 5
+    },
+    {
+      "name": "Cliente Dos",
+      "role": "Founder @ Startup Y",
+      "text": "Entendió el producto desde el primer día. Mejoramos la conversión en un 40%.",
+      "rating": 5
+    },
+    {
+      "name": "Colega Tres",
+      "role": "Tech Lead @ Empresa Z",
+      "text": "Uno de los devs más sólidos con los que trabajé. Código limpio y buen ojo para UX.",
+      "rating": 5
+    }
+  ],
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "¿Tenés un proyecto en mente? ¡Hablemos!",
+    "heading": "Hablemos",
+    "description": "Estoy disponible para proyectos freelance, colaboraciones o simplemente para charlar sobre tech. Respondo en menos de 24hs."
+  },
+  "footer": {
+    "tagline": "Hecho con",
+    "taglineEnd": "y mucho café",
+    "credit": "Soumyajit Behera",
+    "creditUrl": "https://github.com/soumyajit4419/Portfolio"
+  },
+  "seo": {
+    "title": "José Andrés | Full Stack Developer",
+    "description": "Portafolio de José Andrés — Full Stack Developer especializado en React, Node.js.",
+    "siteUrl": "https://portafolito.vercel.app"
+  },
+  "currently": {
+    "title": "Ahora",
+    "subtitle": "En qué ando metido estos días",
+    "items": [
+      {
+        "label": "Construyendo",
+        "value": "Mi portafolio con React y Tailwind",
+        "emoji": "🚀"
+      },
+      {
+        "label": "Aprendiendo",
+        "value": "TypeScript avanzado y AWS",
+        "emoji": "📚"
+      },
+      {
+        "label": "Leyendo",
+        "value": "Clean Code de Robert C. Martin",
+        "emoji": "📖"
+      },
+      {
+        "label": "Escuchando",
+        "value": "Lo-fi para concentrarme",
+        "emoji": "🎧"
+      }
+    ]
+  }
+}

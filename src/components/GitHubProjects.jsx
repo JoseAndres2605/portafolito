@@ -79,7 +79,7 @@ export default function GitHubProjects() {
       {loading && (
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {Array.from({ length: MAX_REPOS }).map((_, i) => (
-            <div key={i} className="h-44 rounded-2xl bg-light-card dark:bg-dark-card border border-light-border dark:border-dark-border animate-pulse" />
+            <div key={i} className="h-44 rounded-2xl bg-light-card dark:bg-dark-card border border-light-border dark:border-dark-border animate-pulse shimmer" />
           ))}
         </div>
       )}
