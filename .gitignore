@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+.DS_Store
+*.log
+_backup_imagenes
+setup.cjs
+fase2.cjs
+fase3.cjs
