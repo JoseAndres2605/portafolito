@@ -3,12 +3,24 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --primary-rgb: 194 65 12;      /* terracota #C2410C */
+    --accent-rgb: 120 113 108;     /* piedra #78716C */
+  }
+  .dark {
+    --primary-rgb: 234 88 12;      /* terracota claro #EA580C */
+    --accent-rgb: 168 162 158;     /* piedra clara #A8A29E */
+  }
+
   html { scroll-behavior: smooth; scroll-padding-top: 80px; -webkit-tap-highlight-color: transparent; }
   @media (max-width: 1023px) {
     html { scroll-padding-bottom: 100px; }
     body { overscroll-behavior-y: contain; }
   }
-  body { font-family: "Inter", system-ui, sans-serif; }
+  body {
+    font-family: "Inter", system-ui, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
 
   ::-webkit-scrollbar { width: 10px; }
   ::-webkit-scrollbar-track { background: transparent; }
@@ -24,14 +36,14 @@
   }
 
   ::selection {
-    background: #6366f1;
+    background: #C2410C;
     color: white;
   }
 
   *:focus-visible {
-    outline: 2px solid #6366f1;
+    outline: 2px solid #C2410C;
     outline-offset: 3px;
-    border-radius: 4px;
+    border-radius: 6px;
   }
 }
 
@@ -330,5 +342,334 @@ main > section {
   .carousel-snap::-webkit-scrollbar { display: none; }
   .carousel-snap > * {
     scroll-snap-align: center;
+  }
+}
+
+
+/* fase13 — performance + UX polish */
+
+/* Active states para touch (feedback al tocar) */
+@media (hover: none) {
+  button:active,
+  a:active {
+    transform: scale(0.98);
+    opacity: 0.92;
+    transition: transform 0.1s ease, opacity 0.1s ease;
+  }
+}
+
+/* Botón primario: feedback táctil */
+.btn-primary {
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+.btn-primary:active {
+  transform: scale(0.98);
+}
+@media (hover: none) {
+  .btn-primary:active {
+    box-shadow: 0 0 0 4px rgba(194, 65, 12, 0.15);
+  }
+}
+
+/* Focus visible consistente */
+:focus-visible {
+  outline: 2px solid rgb(var(--primary-rgb));
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Touch targets 44px mínimo en mobile (Apple/Google guidelines) */
+@media (max-width: 768px) {
+  button,
+  a[role="button"] {
+    min-height: 44px;
+  }
+}
+
+/* Suavizado de scroll en iOS */
+@supports (-webkit-touch-callout: none) {
+  html {
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* Respetar prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Reducir datos si el usuario lo pidió */
+@media (prefers-reduced-data: reduce) {
+  img, video {
+    filter: none;
+  }
+}
+
+
+/* fase14 — scroll polish */
+@layer base {
+  html {
+    scroll-padding-top: 88px;
+    scroll-padding-bottom: 60px;
+  }
+  @media (max-width: 1024px) {
+    html {
+      scroll-padding-top: 72px;
+    }
+  }
+}
+
+/* Sección con reveal al aparecer (mejora la percepción de velocidad) */
+section[id] {
+  scroll-margin-top: 88px;
+}
+
+/* Selección de texto con terracota suave */
+::selection {
+  background: rgba(194, 65, 12, 0.25);
+  color: inherit;
+}
+
+/* Smooth transitions para links internos */
+a[href^="#"] {
+  transition: color 0.15s ease, opacity 0.15s ease;
+}
+
+
+/* fase14 — scroll polish */
+@layer base {
+  html {
+    scroll-padding-top: 88px;
+    scroll-padding-bottom: 60px;
+  }
+  @media (max-width: 1024px) {
+    html {
+      scroll-padding-top: 72px;
+    }
+  }
+}
+
+/* Sección con reveal al aparecer (mejora la percepción de velocidad) */
+section[id] {
+  scroll-margin-top: 88px;
+}
+
+/* Selección de texto con terracota suave */
+::selection {
+  background: rgba(194, 65, 12, 0.25);
+  color: inherit;
+}
+
+/* Smooth transitions para links internos */
+a[href^="#"] {
+  transition: color 0.15s ease, opacity 0.15s ease;
+}
+
+
+/* fase15 — polish UI/UX universal */
+
+/* ─── Transiciones refinadas (cubic-bezier) ─── */
+:root {
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+* {
+  transition-timing-function: var(--ease-smooth);
+}
+
+/* ─── Glow sutil de secciones (respira con --primary-rgb) ─── */
+#home {
+  background: radial-gradient(
+    ellipse 80% 60% at 50% 30%,
+    rgb(var(--primary-rgb) / 0.05),
+    transparent 70%
+  );
+  transition: background 0.6s var(--ease-smooth);
+}
+
+#about,
+#lunify,
+#projects,
+#tecnologia,
+#diario,
+#currently,
+#contact {
+  position: relative;
+}
+
+#about::before,
+#lunify::before,
+#projects::before,
+#tecnologia::before,
+#currently::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 60% 40% at 15% 20%,
+    rgb(var(--primary-rgb) / 0.03),
+    transparent 60%
+  );
+  transition: background 0.6s var(--ease-smooth);
+  z-index: 0;
+}
+
+#about > *,
+#lunify > *,
+#projects > *,
+#tecnologia > *,
+#currently > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ─── Botón primario refinado ─── */
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  box-shadow: 0 1px 2px rgb(var(--primary-rgb) / 0.2),
+              0 4px 12px rgb(var(--primary-rgb) / 0.15);
+  transition: all 0.25s var(--ease-smooth);
+}
+
+.btn-primary::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.25),
+    transparent
+  );
+  transition: left 0.6s var(--ease-smooth);
+  z-index: 1;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 4px 8px rgb(var(--primary-rgb) / 0.25),
+              0 12px 24px rgb(var(--primary-rgb) / 0.2);
+  transform: translateY(-2px);
+}
+
+.btn-primary:hover::before {
+  left: 100%;
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgb(var(--primary-rgb) / 0.2);
+}
+
+/* ─── Cards: elevación elegante al hover ─── */
+.group:hover img {
+  filter: brightness(1.03);
+}
+
+article.group,
+a.group {
+  transition: transform 0.35s var(--ease-smooth);
+}
+
+article.group:hover,
+a.group:hover {
+  transform: translateY(-3px);
+}
+
+/* ─── Links con underline animado (micro-interacción) ─── */
+a:not([class*="btn"]):not([class*="rounded"]):not([href^="mailto"]):not([href^="#"]):hover {
+  transition: color 0.2s var(--ease-smooth);
+}
+
+/* ─── Focus ring refinado ─── */
+*:focus-visible {
+  outline: 2px solid rgb(var(--primary-rgb));
+  outline-offset: 3px;
+  border-radius: 6px;
+  transition: outline-offset 0.15s var(--ease-smooth);
+}
+
+/* ─── Scrollbar que sigue el color elegido ─── */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    to bottom,
+    rgb(var(--primary-rgb) / 0.7),
+    rgb(var(--accent-rgb) / 0.7)
+  );
+  border-radius: 5px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  transition: background 0.3s var(--ease-smooth);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    to bottom,
+    rgb(var(--primary-rgb)),
+    rgb(var(--accent-rgb))
+  );
+  background-clip: padding-box;
+}
+
+/* ─── Selección de texto con el color activo ─── */
+::selection {
+  background: rgb(var(--primary-rgb) / 0.2);
+  color: inherit;
+}
+
+/* ─── Imágenes: suavizado universal ─── */
+img {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+/* ─── Inputs: focus con color activo ─── */
+input:focus,
+textarea:focus {
+  border-color: rgb(var(--primary-rgb));
+  transition: border-color 0.2s var(--ease-smooth);
+}
+
+/* ─── Navbar: sombra suave cuando scrolleas ─── */
+nav.fixed {
+  backdrop-filter: saturate(180%) blur(12px);
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+}
+
+/* ─── Headings: balance tipográfico ─── */
+h1, h2, h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* ─── Reducción de motion respetada ─── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
   }
 }

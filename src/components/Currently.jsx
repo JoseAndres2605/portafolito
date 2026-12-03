@@ -1,53 +1,68 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { useContent } from "../context/ContentContext";
-import SectionHeading from "./SectionHeading";
-
-const COLORS = [
-  "from-blue-500/20 to-cyan-500/20 border-blue-500/30",
-  "from-purple-500/20 to-pink-500/20 border-purple-500/30",
-  "from-emerald-500/20 to-teal-500/20 border-emerald-500/30",
-  "from-amber-500/20 to-orange-500/20 border-amber-500/30",
-];
 
 export default function Currently() {
   const { content } = useContent();
-  const data = content.currently;
+  const c = content.currently;
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
-  if (!data?.items?.length) return null;
+  if (!c || !c.items?.length) return null;
 
   return (
     <section id="currently" ref={ref} className="section-container">
-      <SectionHeading
-        number="05.5"
-        title={data.title || "Ahora"}
-        subtitle={data.subtitle || "En qué ando metido estos días"}
-      />
+      {/* Eyebrow */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={inView ? { opacity: 1, y: 0 } : {}}
+        transition={{ duration: 0.5 }}
+        className="mb-16"
+      >
+        <span className="font-mono text-xs uppercase tracking-[0.2em] text-primary">
+          06 &middot; Ahora
+        </span>
+      </motion.div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5 max-w-4xl mx-auto">
-        {data.items.map((item, i) => (
+      {/* Header */}
+      <div className="max-w-3xl mb-16">
+        <motion.h2
+          initial={{ opacity: 0, y: 20 }}
+          animate={inView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.6, delay: 0.1 }}
+          className="font-serif text-4xl md:text-6xl font-light tracking-tight leading-[1.1] mb-6 text-ink dark:text-slate-100"
+        >
+          {c.titulo || "Ahora"}
+        </motion.h2>
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={inView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.5, delay: 0.2 }}
+          className="text-base md:text-lg text-stone-600 dark:text-stone-400 leading-relaxed text-balance"
+        >
+          Una foto rápida de lo que está en mi cabeza y en mis manos estos días.
+        </motion.p>
+      </div>
+
+      {/* Grid 2x2 editorial */}
+      <div className="grid sm:grid-cols-2 gap-x-12 gap-y-10 max-w-4xl">
+        {c.items.map((item, i) => (
           <motion.div
             key={i}
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.5, delay: 0.2 + i * 0.1 }}
-            className={`relative p-5 rounded-2xl bg-gradient-to-br ${COLORS[i % COLORS.length]} backdrop-blur-sm border hover:-translate-y-1 transition-all duration-300 group`}
+            transition={{ duration: 0.5, delay: 0.3 + i * 0.08 }}
+            className="border-t border-light-border dark:border-dark-border pt-5"
           >
-            <div className="flex items-start gap-4">
-              <div className="text-4xl shrink-0 group-hover:scale-110 transition-transform">
-                {item.emoji || "✨"}
-              </div>
-              <div className="flex-1 min-w-0">
-                <p className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">
-                  {item.label}
-                </p>
-                <p className="text-sm md:text-base font-medium text-slate-800 dark:text-slate-200 leading-snug">
-                  {item.value}
-                </p>
-              </div>
+            <div className="flex items-center gap-3 mb-3">
+              {item.emoji && <span className="text-2xl">{item.emoji}</span>}
+              <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-primary">
+                {item.label}
+              </span>
             </div>
+            <p className="text-base md:text-lg text-ink dark:text-slate-200 leading-snug font-medium">
+              {item.value}
+            </p>
           </motion.div>
         ))}
       </div>

@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import { FaSun, FaMoon, FaBars, FaTimes } from "react-icons/fa";
 import { useTheme } from "../context/ThemeContext";
 import { useLanguage } from "../i18n/LanguageContext";
@@ -7,18 +7,19 @@ import { useActiveSection } from "../hooks/useActiveSection";
 import LanguageSwitcher from "./LanguageSwitcher";
 
 const LINKS = [
-  { key: "home", href: "home" },
-  { key: "about", href: "about" },
-  { key: "skills", href: "skills" },
-  { key: "projects", href: "projects" },
-  { key: "github", href: "github" },
-  { key: "experience", href: "experience" },
-  { key: "contact", href: "contact" },
+  { key: "inicio", href: "home", labelEs: "Inicio", labelEn: "Home" },
+  { key: "sobreMi", href: "about", labelEs: "Sobre mí", labelEn: "About" },
+  { key: "lunify", href: "lunify", labelEs: "Lunify", labelEn: "Lunify" },
+  { key: "proyectos", href: "projects", labelEs: "Proyectos", labelEn: "Projects" },
+  { key: "tecnologia", href: "tecnologia", labelEs: "Tecnología", labelEn: "Tech" },
+  { key: "diario", href: "diario", labelEs: "Diario", labelEn: "Journal" },
+  { key: "ahora", href: "currently", labelEs: "Ahora", labelEn: "Now" },
+  { key: "contacto", href: "contact", labelEs: "Contacto", labelEn: "Contact" },
 ];
 
 export default function Navbar() {
   const { theme, toggleTheme } = useTheme();
-  const { t } = useLanguage();
+  const { lang } = useLanguage();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const active = useActiveSection(LINKS.map((l) => l.href));
@@ -29,107 +30,119 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  useEffect(() => {
+    if (open) document.body.style.overflow = "hidden";
+    else document.body.style.overflow = "";
+    return () => { document.body.style.overflow = ""; };
+  }, [open]);
+
   return (
-    <motion.nav
-      initial={{ y: -80 }}
-      animate={{ y: 0 }}
-      className={"fixed top-0 w-full z-50 transition-all duration-300 " +
-        (scrolled
-          ? "bg-light-card/80 dark:bg-dark-card/80 backdrop-blur-lg shadow-lg"
-          : "bg-transparent") + (scrolled ? " border-b border-light-border/50 dark:border-dark-border/50" : "")}
-    >
-      <div className="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
-        <a
-          href="#home"
-          className="text-xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent"
-        >
-          José Andrés.
-        </a>
-
-        <div className="hidden md:flex items-center gap-5">
-          {LINKS.map((l) => {
-            const isActive = active === l.href;
-            return (
-              <a
-                key={l.key}
-                href={`#${l.href}`}
-                className={`text-sm font-medium transition-colors relative py-1 ${
-                  isActive ? "text-primary" : "hover:text-primary"
-                }`}
-              >
-                {t(`nav.${l.key}`)}
-                {isActive && (
-                  <>
-                <>
-                <motion.span
-                  layoutId="active-indicator"
-                  className="absolute -bottom-1 left-0 right-0 h-0.5 bg-gradient-to-r from-primary to-accent rounded-full"
-                />
-                <motion.span
-                  layoutId="active-dot"
-                  className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-primary"
-                />
-              </>
-                <motion.span
-                  layoutId="active-dot"
-                  className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-primary"
-                />
-              </>
-                )}
-              </a>
-            );
-          })}
-          <LanguageSwitcher />
-          <kbd className="hidden xl:flex items-center gap-1 px-2 py-1 rounded-md bg-light-border dark:bg-dark-border text-[10px] font-mono text-slate-500">
-            ⌘K
-          </kbd>
-          <button
-            onClick={toggleTheme}
-            className="p-2 rounded-lg bg-primary/10 hover:bg-primary/20 transition-colors"
-            aria-label="Cambiar tema"
+    <>
+      <motion.nav
+        initial={{ y: -80, opacity: 0 }}
+        animate={{ y: 0, opacity: 1 }}
+        transition={{ duration: 0.5 }}
+        className={
+          "fixed top-0 w-full z-50 transition-all duration-300 " +
+          (scrolled
+            ? "bg-paper/85 dark:bg-dark-bg/85 backdrop-blur-lg border-b border-light-border dark:border-dark-border"
+            : "bg-transparent border-b border-transparent")
+        }
+      >
+        <div className="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+          <a
+            href="#home"
+            className="font-serif text-2xl font-medium tracking-tight text-ink dark:text-slate-100"
           >
-            {theme === "dark" ? <FaSun className="text-primary" /> : <FaMoon className="text-primary" />}
-          </button>
-        </div>
+            José Andrés<span className="text-primary">.</span>
+          </a>
 
-        <button
-          className="md:hidden p-2"
-          onClick={() => setOpen(!open)}
-          aria-label="Menú"
-        >
-          {open ? <FaTimes /> : <FaBars />}
-        </button>
-      </div>
+          <div className="hidden lg:flex items-center gap-8">
+            {LINKS.map((l) => {
+              const isActive = active === l.href;
+              return (
+                <a
+                  key={l.key}
+                  href={`#${l.href}`}
+                  className={`text-sm font-medium transition-colors relative py-1 ${
+                    isActive
+                      ? "text-primary"
+                      : "text-stone-600 dark:text-stone-400 hover:text-primary"
+                  }`}
+                >
+                  {lang === "en" ? l.labelEn : l.labelEs}
+                  {isActive && (
+                    <motion.span
+                      layoutId="navbar-active"
+                      className="absolute -bottom-1 left-0 right-0 h-px bg-primary"
+                      transition={{ type: "spring", stiffness: 400, damping: 30 }}
+                    />
+                  )}
+                </a>
+              );
+            })}
+            <div className="flex items-center gap-3 pl-4 border-l border-light-border dark:border-dark-border">
+              <LanguageSwitcher />
+              <button
+                onClick={toggleTheme}
+                className="p-2 rounded-lg text-stone-600 dark:text-stone-400 hover:text-primary hover:bg-light-border dark:hover:bg-dark-border transition-colors min-w-[36px] min-h-[36px] flex items-center justify-center"
+                aria-label={theme === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro"}
+              >
+                {theme === "dark" ? <FaSun /> : <FaMoon />}
+              </button>
+            </div>
+          </div>
 
-      {open && (
-        <motion.div
-          initial={{ opacity: 0, height: 0 }}
-          animate={{ opacity: 1, height: "auto" }}
-          className="md:hidden bg-light-card dark:bg-dark-card px-6 py-4 flex flex-col gap-4"
-        >
-          {LINKS.map((l) => (
-            <a
-              key={l.key}
-              href={`#${l.href}`}
-              onClick={() => setOpen(false)}
-              className={`transition-colors ${
-                active === l.href ? "text-primary font-semibold" : "hover:text-primary"
-              }`}
-            >
-              {t(`nav.${l.key}`)}
-            </a>
-          ))}
-          <div className="flex items-center gap-4 pt-2 border-t border-light-border dark:border-dark-border">
+          <div className="lg:hidden flex items-center gap-2">
             <LanguageSwitcher />
             <button
               onClick={toggleTheme}
-              className="flex items-center gap-2 text-sm"
+              className="p-2 rounded-lg text-stone-600 dark:text-stone-400 hover:text-primary transition-colors min-w-[40px] min-h-[40px] flex items-center justify-center"
+              aria-label="Cambiar tema"
             >
-              {theme === "dark" ? <><FaSun /> Modo claro</> : <><FaMoon /> Modo oscuro</>}
+              {theme === "dark" ? <FaSun /> : <FaMoon />}
+            </button>
+            <button
+              className="p-2 text-ink dark:text-slate-100 min-w-[40px] min-h-[40px] flex items-center justify-center"
+              onClick={() => setOpen(!open)}
+              aria-label={open ? "Cerrar menú" : "Abrir menú"}
+            >
+              {open ? <FaTimes /> : <FaBars />}
             </button>
           </div>
-        </motion.div>
-      )}
-    </motion.nav>
+        </div>
+      </motion.nav>
+
+      <AnimatePresence>
+        {open && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 z-40 lg:hidden bg-paper dark:bg-dark-bg pt-20 px-6"
+          >
+            <nav className="flex flex-col gap-1">
+              {LINKS.map((l, i) => (
+                <motion.a
+                  key={l.key}
+                  href={`#${l.href}`}
+                  onClick={() => setOpen(false)}
+                  initial={{ opacity: 0, x: -20 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ delay: 0.05 + i * 0.04 }}
+                  className={`py-4 text-2xl font-serif border-b border-light-border dark:border-dark-border transition-colors ${
+                    active === l.href
+                      ? "text-primary"
+                      : "text-ink dark:text-slate-100 hover:text-primary"
+                  }`}
+                >
+                  {lang === "en" ? l.labelEn : l.labelEs}
+                </motion.a>
+              ))}
+            </nav>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </>
   );
 }

@@ -1,58 +1,57 @@
+import { lazy, Suspense } from "react";
 import { Routes, Route } from "react-router-dom";
-import Preloader from "./components/Preloader";
-import BackgroundBlobs from "./components/BackgroundBlobs";
-import ScrollProgress from "./components/ScrollProgress";
-import CursorGlow from "./components/CursorGlow";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
-import Stats from "./components/Stats";
-import Skills from "./components/Skills";
-import Marquee from "./components/Marquee";
-import Projects from "./components/Projects";
-import GitHubProjects from "./components/GitHubProjects";
-import Experience from "./components/Experience";
-import Testimonials from "./components/Testimonials";
-import Currently from "./components/Currently";
-import AccentColorPicker from "./components/AccentColorPicker";
-import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
-import BottomNav from "./components/BottomNav";
+import ColorThemePicker from "./components/ColorThemePicker";
 import SkipToContent from "./components/SkipToContent";
-import SectionIndicator from "./components/SectionIndicator";
-import CommandPalette from "./components/CommandPalette";
+import SectionSkeleton from "./components/SectionSkeleton";
 import AdminPanel from "./components/Admin/AdminPanel";
 import NotFound from "./components/NotFound";
+
+// Lazy load secciones debajo del fold → primera carga más rápida
+const Lunify = lazy(() => import("./components/Lunify"));
+const Projects = lazy(() => import("./components/Projects"));
+const Tecnologia = lazy(() => import("./components/Tecnologia"));
+const Diario = lazy(() => import("./components/Diario"));
+const Currently = lazy(() => import("./components/Currently"));
+const Contact = lazy(() => import("./components/Contact"));
 
 function MainSite() {
   return (
     <div className="min-h-screen">
       <SkipToContent />
-      <Preloader />
-      <ScrollProgress />
-      <CursorGlow />
-      <BackgroundBlobs />
       <Navbar />
-      <div className="hide-on-touch"><SectionIndicator /></div>
-      <CommandPalette />
       <main id="main-content" className="relative z-10">
+        {/* Above the fold — eager */}
         <Hero />
         <About />
-        <Stats />
-        <Skills />
-        <Marquee />
-        <Projects />
-        <GitHubProjects />
-        <Experience />
-        <Currently />
-        <Testimonials />
-        <Contact />
+
+        {/* Below the fold — lazy */}
+        <Suspense fallback={<SectionSkeleton minHeight="80vh" />}>
+          <Lunify />
+        </Suspense>
+        <Suspense fallback={<SectionSkeleton minHeight="60vh" />}>
+          <Projects />
+        </Suspense>
+        <Suspense fallback={<SectionSkeleton minHeight="70vh" />}>
+          <Tecnologia />
+        </Suspense>
+        <Suspense fallback={<SectionSkeleton minHeight="50vh" />}>
+          <Diario />
+        </Suspense>
+        <Suspense fallback={<SectionSkeleton minHeight="60vh" />}>
+          <Currently />
+        </Suspense>
+        <Suspense fallback={<SectionSkeleton minHeight="70vh" />}>
+          <Contact />
+        </Suspense>
       </main>
       <Footer />
       <ScrollToTop />
-      <BottomNav />
-      <AccentColorPicker />
+      <ColorThemePicker />
     </div>
   );
 }

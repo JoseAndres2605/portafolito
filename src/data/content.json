@@ -54,6 +54,45 @@
         "desc": "Pienso en el usuario final, no solo en la feature.",
         "icon": "FaLightbulb"
       }
+    ],
+    "iniciales": "JA",
+    "foto": null,
+    "intereses": [
+      {
+        "titulo": "Tecnología y programación",
+        "descripcion": "Explorar cómo funcionan las cosas y construir herramientas propias.",
+        "icono": "FaCode"
+      },
+      {
+        "titulo": "Desarrollo de aplicaciones",
+        "descripcion": "Convertir ideas en apps reales, útiles y bien hechas.",
+        "icono": "FaLaptopCode"
+      },
+      {
+        "titulo": "Música y experiencias musicales",
+        "descripcion": "Escuchar, descubrir y pensar cómo mejorar la forma de vivirla.",
+        "icono": "FaMusic"
+      },
+      {
+        "titulo": "Diseño e interfaces digitales",
+        "descripcion": "Que lo visual y lo funcional se sientan naturales al usarlos.",
+        "icono": "FaPalette"
+      },
+      {
+        "titulo": "Exploración de nuevas tecnologías",
+        "descripcion": "Probar herramientas y frameworks antes de que sean tendencia.",
+        "icono": "FaCompass"
+      },
+      {
+        "titulo": "Creación de proyectos personales",
+        "descripcion": "Construir por el gusto de construir, sin depender de un cliente.",
+        "icono": "FaRocket"
+      },
+      {
+        "titulo": "Experimentación con ideas propias",
+        "descripcion": "Darle forma a lo que todavía no existe en mi cabeza.",
+        "icono": "FaLightbulb"
+      }
     ]
   },
   "stats": [
@@ -80,78 +119,6 @@
       "value": 999,
       "suffix": "+",
       "icon": "FaCoffee"
-    }
-  ],
-  "skills": [
-    {
-      "name": "React",
-      "icon": "FaReact",
-      "color": "#61DAFB"
-    },
-    {
-      "name": "JavaScript",
-      "icon": "SiJavascript",
-      "color": "#F7DF1E"
-    },
-    {
-      "name": "TypeScript",
-      "icon": "SiTypescript",
-      "color": "#3178C6"
-    },
-    {
-      "name": "Node.js",
-      "icon": "FaNodeJs",
-      "color": "#339933"
-    },
-    {
-      "name": "Express",
-      "icon": "SiExpress",
-      "color": "#888888"
-    },
-    {
-      "name": "MongoDB",
-      "icon": "SiMongodb",
-      "color": "#47A248"
-    },
-    {
-      "name": "PostgreSQL",
-      "icon": "SiPostgresql",
-      "color": "#336791"
-    },
-    {
-      "name": "Tailwind",
-      "icon": "SiTailwindcss",
-      "color": "#06B6D4"
-    },
-    {
-      "name": "HTML5",
-      "icon": "FaHtml5",
-      "color": "#E34F26"
-    },
-    {
-      "name": "CSS3",
-      "icon": "FaCss3Alt",
-      "color": "#1572B6"
-    },
-    {
-      "name": "Python",
-      "icon": "FaPython",
-      "color": "#3776AB"
-    },
-    {
-      "name": "Git",
-      "icon": "FaGitAlt",
-      "color": "#F05032"
-    },
-    {
-      "name": "Docker",
-      "icon": "FaDocker",
-      "color": "#2496ED"
-    },
-    {
-      "name": "AWS",
-      "icon": "FaAws",
-      "color": "#FF9900"
     }
   ],
   "marquee": [
@@ -313,23 +280,178 @@
     "items": [
       {
         "label": "Construyendo",
-        "value": "Mi portafolio con React y Tailwind",
-        "emoji": "🚀"
+        "value": "Lunify y otros experimentos",
+        "emoji": "🌙"
       },
       {
-        "label": "Aprendiendo",
-        "value": "TypeScript avanzado y AWS",
-        "emoji": "📚"
+        "label": "Explorando",
+        "value": "Nuevas tecnologías y herramientas",
+        "emoji": "🔭"
       },
       {
-        "label": "Leyendo",
-        "value": "Clean Code de Robert C. Martin",
-        "emoji": "📖"
+        "label": "Pensando",
+        "value": "Ideas para próximos proyectos",
+        "emoji": "💡"
       },
       {
         "label": "Escuchando",
-        "value": "Lo-fi para concentrarme",
+        "value": "Música mientras construyo",
         "emoji": "🎧"
+      }
+    ]
+  },
+  "lunify": {
+    "titulo": "Lunify",
+    "subtitulo": "Aplicación musical multiplataforma",
+    "descripcion": "Lunify es mi proyecto personal más importante: una aplicación musical que busca ofrecer una experiencia moderna, personalizada y multiplataforma. Está disponible en versión web, escritorio (Electron) y Android (Capacitor), con el objetivo de seguir creciendo hacia iOS.",
+    "estado": "En desarrollo activo",
+    "plataformas": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "tecnologias": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Node.js",
+      "Electron",
+      "Capacitor",
+      "Kotlin",
+      "Android Media3",
+      "ExoPlayer",
+      "MediaSession"
+    ],
+    "idiomas": [
+      "Alemán",
+      "Inglés",
+      "Español",
+      "Francés",
+      "Hindi",
+      "Italiano",
+      "Japonés",
+      "Coreano",
+      "Portugués",
+      "Ruso",
+      "Turco",
+      "Chino"
+    ],
+    "caracteristicas": [
+      {
+        "titulo": "Reproductor musical",
+        "descripcion": "Sistema de reproducción con cola, controles y gestión de biblioteca."
+      },
+      {
+        "titulo": "Cover Packs",
+        "descripcion": "Personalización visual mediante packs de portadas."
+      },
+      {
+        "titulo": "Discord Rich Presence",
+        "descripcion": "Integración con Discord para mostrar qué estás escuchando."
+      }
+    ],
+    "capturas": [],
+    "enlaces": {
+      "web": "https://lunify.artista.workers.dev",
+      "github": "https://github.com/JoseAndres2605",
+      "plugins": "https://github.com/JoseAndres2605/Lunify-Plugins",
+      "themes": "https://github.com/JoseAndres2605/Lunify-Themes"
+    }
+  },
+  "diario": {
+    "titulo": "Diario",
+    "subtitulo": "Novedades, ideas y avances",
+    "vacio": "Todavía no hay publicaciones. Este espacio irá creciendo conmigo.",
+    "entradas": []
+  },
+  "tecnologia": {
+    "titulo": "Tecnología que exploro",
+    "intro": "Herramientas y tecnologías con las que experimento, construyo y aprendo. No es una lista de requisitos — es un mapa de lo que uso mientras voy creando cosas.",
+    "items": [
+      {
+        "nombre": "React",
+        "icono": "FaReact",
+        "color": "#61DAFB",
+        "nota": "Mi base para interfaces. Lo uso en proyectos personales y experimentos."
+      },
+      {
+        "nombre": "JavaScript",
+        "icono": "SiJavascript",
+        "color": "#F7DF1E",
+        "nota": "El lenguaje con el que empecé y con el que sigo construyendo."
+      },
+      {
+        "nombre": "TypeScript",
+        "icono": "SiTypescript",
+        "color": "#3178C6",
+        "nota": "Tipado que ayuda a mantener proyectos grandes sin perder el rumbo."
+      },
+      {
+        "nombre": "Node.js",
+        "icono": "FaNodeJs",
+        "color": "#339933",
+        "nota": "Para todo lo que corre en el servidor o en herramientas de escritorio."
+      },
+      {
+        "nombre": "Express",
+        "icono": "SiExpress",
+        "color": "#888888",
+        "nota": "APIs simples y rápidas cuando necesito algo liviano."
+      },
+      {
+        "nombre": "MongoDB",
+        "icono": "SiMongodb",
+        "color": "#47A248",
+        "nota": "Base de datos flexible para prototipos y proyectos personales."
+      },
+      {
+        "nombre": "PostgreSQL",
+        "icono": "SiPostgresql",
+        "color": "#336791",
+        "nota": "Cuando la estructura de los datos importa más que la velocidad."
+      },
+      {
+        "nombre": "Tailwind",
+        "icono": "SiTailwindcss",
+        "color": "#06B6D4",
+        "nota": "Para maquetar rápido sin pelearme con CSS."
+      },
+      {
+        "nombre": "HTML5",
+        "icono": "FaHtml5",
+        "color": "#E34F26",
+        "nota": "La base de todo lo que construyo en la web."
+      },
+      {
+        "nombre": "CSS3",
+        "icono": "FaCss3Alt",
+        "color": "#1572B6",
+        "nota": "Detalles, transiciones y el pulido visual de los proyectos."
+      },
+      {
+        "nombre": "Python",
+        "icono": "FaPython",
+        "color": "#3776AB",
+        "nota": "Scripts, automatizaciones y exploración de datos."
+      },
+      {
+        "nombre": "Git",
+        "icono": "FaGitAlt",
+        "color": "#F05032",
+        "nota": "Versionado y trabajo con repositorios propios y colaborativos."
+      },
+      {
+        "nombre": "Docker",
+        "icono": "FaDocker",
+        "color": "#2496ED",
+        "nota": "Para reproducir entornos y no depender de mi máquina."
+      },
+      {
+        "nombre": "AWS",
+        "icono": "FaAws",
+        "color": "#FF9900",
+        "nota": "Explorando despliegue y servicios en la nube."
       }
     ]
   }

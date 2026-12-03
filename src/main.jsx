@@ -8,6 +8,15 @@ import { ToastProvider } from "./context/ToastContext";
 import App from "./App";
 import "./index.css";
 
+// Registrar Service Worker solo en producción
+if (import.meta.env.PROD && "serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js").catch(() => {
+      // Fallo silencioso — no rompe la app
+    });
+  });
+}
+
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <BrowserRouter>
