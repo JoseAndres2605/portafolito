@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portafolito.vercel.app/sitemap.xml
+Sitemap: https://joseandres2605.vercel.app/sitemap.xml
