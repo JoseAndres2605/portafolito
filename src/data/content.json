@@ -2,314 +2,172 @@
   "perfil": {
     "nombre": "José Andrés",
     "nombreCompleto": "José Andrés",
-    "rol": "Full Stack Developer",
-    "bio": "Construyo aplicaciones web modernas, rápidas y con buena UX.",
+    "rol": "Creador de proyectos digitales",
+    "bio": "Un espacio para compartir mis ideas, proyectos y todo lo que voy descubriendo mientras exploro el mundo de la tecnología.",
     "ubicacion": "Colombia",
-    "disponible": true,
-    "github": "joseandresdev",
-    "linkedin": "joseandresdev",
-    "email": "tu@email.com"
+    "disponible": null,
+    "github": "JoseAndres2605",
+    "linkedin": null,
+    "email": null
   },
   "hero": {
     "greeting": "¡Hola! Soy",
     "greetingEn": "Hi! I'm",
     "roles": [
-      "Full Stack Developer",
-      "Frontend Engineer",
-      "Backend Developer",
-      "Problem Solver"
+      "Explorador de ideas",
+      "Creador de proyectos",
+      "Entusiasta de la tecnología",
+      "Siempre aprendiendo"
     ],
     "rolesEn": [
-      "Full Stack Developer",
-      "Frontend Engineer",
-      "Backend Developer",
-      "Problem Solver"
+      "Exploring new ideas",
+      "Building personal projects",
+      "Technology enthusiast",
+      "Always learning"
     ],
-    "bioEn": "I build modern, fast web apps with great UX.",
-    "projectsBtn": "Ver proyectos",
-    "projectsBtnEn": "See projects",
-    "contactBtn": "Contactame",
-    "contactBtnEn": "Contact me"
+    "bio": "Me gusta explorar, experimentar y convertir ideas en proyectos propios. Este es un pequeño espacio donde comparto lo que hago, lo que me interesa y lo que voy descubriendo por el camino.",
+    "bioEn": "I enjoy exploring, experimenting and turning ideas into personal projects. This is my little corner to share what I create, what interests me and what I discover along the way.",
+    "projectsBtn": "Explorar mis proyectos",
+    "projectsBtnEn": "Explore my projects",
+    "contactBtn": "Conectar conmigo",
+    "contactBtnEn": "Get in touch"
   },
   "about": {
-    "title": "Sobre mí",
-    "subtitle": "Un poco sobre quién soy y cómo trabajo",
+    "title": "Un poco sobre mí",
+    "subtitle": "La persona detrás de las ideas y los proyectos.",
     "paragraphs": [
-      "Soy desarrollador full stack apasionado por crear experiencias web que se sientan rápidas y naturales. Me gusta resolver problemas reales con código limpio y buen diseño.",
-      "Cuando no estoy programando, estoy aprendiendo nuevas tecnologías, contribuyendo a open source o experimentando con side projects."
+      "Soy José Andrés. Me gusta la tecnología, la música y todo lo que tenga que ver con crear cosas nuevas. Disfruto explorar ideas, experimentar con herramientas y descubrir hasta dónde puede llegar algo que comienza siendo una simple curiosidad.",
+      "No todo se trata de programar. También me interesa el diseño, las experiencias digitales y los pequeños detalles que hacen que un proyecto tenga personalidad. Este espacio reúne un poco de todo eso: lo que soy, lo que hago y lo que todavía tengo por descubrir."
     ],
     "highlights": [
       {
-        "title": "Código limpio",
-        "desc": "Escribo código mantenible, testeable y escalable.",
-        "icon": "FaCode"
-      },
-      {
-        "title": "Performance",
-        "desc": "Optimizo cada milisegundo para una UX fluida.",
-        "icon": "FaRocket"
-      },
-      {
-        "title": "Producto",
-        "desc": "Pienso en el usuario final, no solo en la feature.",
+        "title": "Ideas propias",
+        "desc": "Me gusta imaginar proyectos y encontrar la manera de convertirlos en algo real.",
         "icon": "FaLightbulb"
+      },
+      {
+        "title": "Explorar y aprender",
+        "desc": "Siempre hay algo nuevo que descubrir, probar y entender.",
+        "icon": "FaCompass"
+      },
+      {
+        "title": "Crear con identidad",
+        "desc": "Disfruto cuidar los detalles y dar personalidad a cada proyecto.",
+        "icon": "FaPalette"
       }
     ],
     "iniciales": "JA",
     "foto": null,
     "intereses": [
       {
-        "titulo": "Tecnología y programación",
-        "descripcion": "Explorar cómo funcionan las cosas y construir herramientas propias.",
+        "titulo": "Tecnología",
+        "descripcion": "Descubrir herramientas, explorar posibilidades y entender cómo funcionan las cosas.",
         "icono": "FaCode"
       },
       {
-        "titulo": "Desarrollo de aplicaciones",
-        "descripcion": "Convertir ideas en apps reales, útiles y bien hechas.",
-        "icono": "FaLaptopCode"
-      },
-      {
-        "titulo": "Música y experiencias musicales",
-        "descripcion": "Escuchar, descubrir y pensar cómo mejorar la forma de vivirla.",
-        "icono": "FaMusic"
-      },
-      {
-        "titulo": "Diseño e interfaces digitales",
-        "descripcion": "Que lo visual y lo funcional se sientan naturales al usarlos.",
-        "icono": "FaPalette"
-      },
-      {
-        "titulo": "Exploración de nuevas tecnologías",
-        "descripcion": "Probar herramientas y frameworks antes de que sean tendencia.",
-        "icono": "FaCompass"
-      },
-      {
-        "titulo": "Creación de proyectos personales",
-        "descripcion": "Construir por el gusto de construir, sin depender de un cliente.",
+        "titulo": "Proyectos personales",
+        "descripcion": "Dar forma a ideas propias y ver cómo evolucionan con el tiempo.",
         "icono": "FaRocket"
       },
       {
-        "titulo": "Experimentación con ideas propias",
-        "descripcion": "Darle forma a lo que todavía no existe en mi cabeza.",
+        "titulo": "Música",
+        "descripcion": "Descubrir música y explorar nuevas formas de disfrutarla.",
+        "icono": "FaMusic"
+      },
+      {
+        "titulo": "Diseño digital",
+        "descripcion": "Me interesa cómo los colores, las interfaces y los pequeños detalles construyen experiencias.",
+        "icono": "FaPalette"
+      },
+      {
+        "titulo": "Aprendizaje",
+        "descripcion": "Investigar, experimentar y descubrir nuevas formas de hacer las cosas.",
+        "icono": "FaBookOpen"
+      },
+      {
+        "titulo": "Creatividad",
+        "descripcion": "Imaginar posibilidades y convertir pensamientos en creaciones propias.",
         "icono": "FaLightbulb"
       }
     ]
   },
-  "stats": [
-    {
-      "label": "Años de experiencia",
-      "value": 3,
-      "suffix": "+",
-      "icon": "FaCode"
-    },
-    {
-      "label": "Proyectos completados",
-      "value": 25,
-      "suffix": "+",
-      "icon": "FaProjectDiagram"
-    },
-    {
-      "label": "Clientes felices",
-      "value": 15,
-      "suffix": "+",
-      "icon": "FaUsers"
-    },
-    {
-      "label": "Cafés tomados",
-      "value": 999,
-      "suffix": "+",
-      "icon": "FaCoffee"
-    }
-  ],
-  "marquee": [
-    {
-      "name": "React",
-      "icon": "FaReact",
-      "color": "#61DAFB"
-    },
-    {
-      "name": "Next.js",
-      "icon": "SiNextdotjs",
-      "color": "#000000"
-    },
-    {
-      "name": "TypeScript",
-      "icon": "SiTypescript",
-      "color": "#3178C6"
-    },
-    {
-      "name": "JavaScript",
-      "icon": "SiJavascript",
-      "color": "#F7DF1E"
-    },
-    {
-      "name": "Node.js",
-      "icon": "FaNodeJs",
-      "color": "#339933"
-    },
-    {
-      "name": "Tailwind",
-      "icon": "SiTailwindcss",
-      "color": "#06B6D4"
-    },
-    {
-      "name": "Docker",
-      "icon": "FaDocker",
-      "color": "#2496ED"
-    },
-    {
-      "name": "AWS",
-      "icon": "FaAws",
-      "color": "#FF9900"
-    },
-    {
-      "name": "Git",
-      "icon": "FaGitAlt",
-      "color": "#F05032"
-    },
-    {
-      "name": "Vite",
-      "icon": "SiVite",
-      "color": "#646CFF"
-    }
-  ],
+  "stats": [],
+  "marquee": [],
   "projects": [
     {
-      "title": "Proyecto Uno",
-      "desc": "App web para gestionar tareas con autenticación y colaboración en tiempo real.",
+      "title": "Lunify",
+      "desc": "Un proyecto personal dedicado a la música. Una aplicación que estoy construyendo y haciendo evolucionar para reunir reproducción musical, personalización y una experiencia multiplataforma bajo una identidad propia.",
       "tech": [
-        "React",
-        "Node.js",
-        "MongoDB"
+        "JavaScript",
+        "Electron",
+        "Capacitor",
+        "Kotlin"
       ],
-      "category": "Full Stack",
-      "image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=800",
-      "github": "https://github.com/joseandresdev/proyecto1",
-      "demo": "https://proyecto1.com"
-    },
-    {
-      "title": "Proyecto Dos",
-      "desc": "Dashboard analítico con gráficos interactivos y visualización de datos en vivo.",
-      "tech": [
-        "React",
-        "D3.js",
-        "Tailwind"
-      ],
-      "category": "Frontend",
-      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800",
-      "github": "https://github.com/joseandresdev/proyecto2",
-      "demo": "https://proyecto2.com"
-    },
-    {
-      "title": "Proyecto Tres",
-      "desc": "API RESTful con autenticación JWT, rate limiting y documentación Swagger.",
-      "tech": [
-        "Node.js",
-        "Express",
-        "PostgreSQL"
-      ],
-      "category": "Backend",
-      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800",
-      "github": "https://github.com/joseandresdev/proyecto3",
-      "demo": "https://proyecto3.com"
+      "category": "Proyecto personal",
+      "image": null,
+      "github": "https://github.com/JoseAndres2605",
+      "demo": "https://lunify.artista.workers.dev"
     }
   ],
-  "experience": [
-    {
-      "type": "work",
-      "title": "Desarrollador Full Stack",
-      "company": "Empresa Actual",
-      "period": "2023 — Presente",
-      "desc": "Desarrollo de aplicaciones web con React y Node.js."
-    },
-    {
-      "type": "work",
-      "title": "Frontend Developer",
-      "company": "Empresa Anterior",
-      "period": "2021 — 2023",
-      "desc": "Construí interfaces con React, mejoré la performance en 40%."
-    },
-    {
-      "type": "edu",
-      "title": "Ingeniería en Sistemas",
-      "company": "Tu Universidad",
-      "period": "2017 — 2021",
-      "desc": "Graduado con honores."
-    }
-  ],
-  "testimonials": [
-    {
-      "name": "Cliente Uno",
-      "role": "CTO @ Empresa X",
-      "text": "Trabajar con él fue un antes y un después. Entregó antes de tiempo y con calidad impecable.",
-      "rating": 5
-    },
-    {
-      "name": "Cliente Dos",
-      "role": "Founder @ Startup Y",
-      "text": "Entendió el producto desde el primer día. Mejoramos la conversión en un 40%.",
-      "rating": 5
-    },
-    {
-      "name": "Colega Tres",
-      "role": "Tech Lead @ Empresa Z",
-      "text": "Uno de los devs más sólidos con los que trabajé. Código limpio y buen ojo para UX.",
-      "rating": 5
-    }
-  ],
+  "experience": [],
+  "testimonials": [],
   "contact": {
-    "title": "Contacto",
-    "subtitle": "¿Tenés un proyecto en mente? ¡Hablemos!",
-    "heading": "Hablemos",
-    "description": "Estoy disponible para proyectos freelance, colaboraciones o simplemente para charlar sobre tech. Respondo en menos de 24hs."
+    "title": "Hablemos",
+    "subtitle": "Siempre hay espacio para una buena conversación.",
+    "heading": "¿Conectamos?",
+    "description": "Si te interesa alguno de mis proyectos, tienes alguna idea que compartir o simplemente quieres hablar sobre tecnología y creatividad, puedes encontrarme por aquí."
   },
   "footer": {
-    "tagline": "Hecho con",
-    "taglineEnd": "y mucho café",
-    "credit": "Soumyajit Behera",
-    "creditUrl": "https://github.com/soumyajit4419/Portfolio"
+    "tagline": "Un espacio personal hecho con",
+    "taglineEnd": "curiosidad y creatividad.",
+    "credit": "José Andrés",
+    "creditUrl": "https://github.com/JoseAndres2605"
   },
   "seo": {
-    "title": "José Andrés | Full Stack Developer",
-    "description": "Portafolio de José Andrés — Full Stack Developer especializado en React, Node.js.",
+    "title": "José Andrés Pérez — Mi espacio personal",
+    "description": "Conoce mi mundo digital: proyectos personales, tecnología, música, ideas y experimentos.",
     "siteUrl": "https://joseandres2605.vercel.app"
   },
   "currently": {
-    "title": "Ahora",
-    "subtitle": "En qué ando metido estos días",
+    "title": "Por ahora",
+    "subtitle": "Algunas cosas que forman parte de mi presente.",
     "items": [
       {
         "label": "Construyendo",
-        "value": "Lunify y otros experimentos",
+        "value": "Lunify y nuevas ideas.",
         "emoji": "🌙"
       },
       {
         "label": "Explorando",
-        "value": "Nuevas tecnologías y herramientas",
+        "value": "Tecnologías y nuevas posibilidades.",
         "emoji": "🔭"
       },
       {
-        "label": "Pensando",
-        "value": "Ideas para próximos proyectos",
+        "label": "Creando",
+        "value": "Proyectos y experimentos personales.",
         "emoji": "💡"
       },
       {
-        "label": "Escuchando",
-        "value": "Música mientras construyo",
+        "label": "Disfrutando",
+        "value": "La música y todo lo que me inspira.",
         "emoji": "🎧"
       }
     ]
   },
   "lunify": {
     "titulo": "Lunify",
-    "subtitulo": "Aplicación musical multiplataforma",
-    "descripcion": "Lunify es mi proyecto personal más importante: una aplicación musical que busca ofrecer una experiencia moderna, personalizada y multiplataforma. Está disponible en versión web, escritorio (Electron) y Android (Capacitor), con el objetivo de seguir creciendo hacia iOS.",
+    "subtitulo": "Un proyecto personal que sigue evolucionando.",
+    "descripcion": "Lunify nació como una idea para explorar otra forma de disfrutar la música. Hoy es uno de mis proyectos personales más importantes: una aplicación musical con identidad propia, en constante desarrollo y con una visión multiplataforma. Es un espacio donde experimento con tecnología, diseño, reproducción musical y personalización.",
     "estado": "En desarrollo activo",
     "plataformas": [
       "Windows",
       "Linux",
       "macOS",
-      "Android"
+      "Android",
+      "Web"
+    ],
+    "objetivoFuturo": [
+      "iOS"
     ],
     "tecnologias": [
       "HTML",
@@ -339,16 +197,20 @@
     ],
     "caracteristicas": [
       {
-        "titulo": "Reproductor musical",
-        "descripcion": "Sistema de reproducción con cola, controles y gestión de biblioteca."
+        "titulo": "Experiencia musical",
+        "descripcion": "Un reproductor y entorno musical que continúa evolucionando."
       },
       {
-        "titulo": "Cover Packs",
-        "descripcion": "Personalización visual mediante packs de portadas."
+        "titulo": "Personalización",
+        "descripcion": "Cover Packs para explorar diferentes estilos visuales."
       },
       {
-        "titulo": "Discord Rich Presence",
-        "descripcion": "Integración con Discord para mostrar qué estás escuchando."
+        "titulo": "Integración con Discord",
+        "descripcion": "Rich Presence para compartir la actividad musical."
+      },
+      {
+        "titulo": "Experiencia multiplataforma",
+        "descripcion": "Un proyecto que busca crecer entre escritorio, dispositivos móviles y web."
       }
     ],
     "capturas": [],
@@ -361,97 +223,67 @@
   },
   "diario": {
     "titulo": "Diario",
-    "subtitulo": "Novedades, ideas y avances",
+    "subtitulo": "Ideas, descubrimientos y cosas que van pasando.",
     "vacio": "Todavía no hay publicaciones. Este espacio irá creciendo conmigo.",
     "entradas": []
   },
   "tecnologia": {
-    "titulo": "Tecnología que exploro",
-    "intro": "Herramientas y tecnologías con las que experimento, construyo y aprendo. No es una lista de requisitos — es un mapa de lo que uso mientras voy creando cosas.",
+    "titulo": "Mi mundo tecnológico",
+    "intro": "La tecnología es una parte importante de las cosas que creo. Aquí iré reuniendo herramientas y tecnologías que forman parte de mis proyectos y experimentos. No es una lista de logros, sino una pequeña ventana a lo que voy explorando.",
     "items": [
       {
-        "nombre": "React",
-        "icono": "FaReact",
-        "color": "#61DAFB",
-        "nota": "Mi base para interfaces. Lo uso en proyectos personales y experimentos."
+        "nombre": "HTML",
+        "icono": "FaHtml5",
+        "color": "#E34F26",
+        "nota": "La estructura de las experiencias que construyo para la web."
+      },
+      {
+        "nombre": "CSS",
+        "icono": "FaCss3Alt",
+        "color": "#1572B6",
+        "nota": "Diseño, estilos y detalles visuales."
       },
       {
         "nombre": "JavaScript",
         "icono": "SiJavascript",
         "color": "#F7DF1E",
-        "nota": "El lenguaje con el que empecé y con el que sigo construyendo."
-      },
-      {
-        "nombre": "TypeScript",
-        "icono": "SiTypescript",
-        "color": "#3178C6",
-        "nota": "Tipado que ayuda a mantener proyectos grandes sin perder el rumbo."
+        "nota": "La lógica que da vida a mis proyectos."
       },
       {
         "nombre": "Node.js",
         "icono": "FaNodeJs",
         "color": "#339933",
-        "nota": "Para todo lo que corre en el servidor o en herramientas de escritorio."
+        "nota": "Parte del entorno que utilizo en mis aplicaciones."
       },
       {
-        "nombre": "Express",
-        "icono": "SiExpress",
-        "color": "#888888",
-        "nota": "APIs simples y rápidas cuando necesito algo liviano."
+        "nombre": "Electron",
+        "icono": "SiElectron",
+        "color": "#47848F",
+        "nota": "Tecnología utilizada para llevar Lunify al escritorio."
       },
       {
-        "nombre": "MongoDB",
-        "icono": "SiMongodb",
-        "color": "#47A248",
-        "nota": "Base de datos flexible para prototipos y proyectos personales."
+        "nombre": "Capacitor",
+        "icono": "SiCapacitor",
+        "color": "#119EFF",
+        "nota": "La base de la integración móvil de Lunify."
       },
       {
-        "nombre": "PostgreSQL",
-        "icono": "SiPostgresql",
-        "color": "#336791",
-        "nota": "Cuando la estructura de los datos importa más que la velocidad."
+        "nombre": "Kotlin",
+        "icono": "SiKotlin",
+        "color": "#7F52FF",
+        "nota": "Parte del desarrollo e integración nativa en Android."
       },
       {
-        "nombre": "Tailwind",
-        "icono": "SiTailwindcss",
-        "color": "#06B6D4",
-        "nota": "Para maquetar rápido sin pelearme con CSS."
-      },
-      {
-        "nombre": "HTML5",
-        "icono": "FaHtml5",
-        "color": "#E34F26",
-        "nota": "La base de todo lo que construyo en la web."
-      },
-      {
-        "nombre": "CSS3",
-        "icono": "FaCss3Alt",
-        "color": "#1572B6",
-        "nota": "Detalles, transiciones y el pulido visual de los proyectos."
-      },
-      {
-        "nombre": "Python",
-        "icono": "FaPython",
-        "color": "#3776AB",
-        "nota": "Scripts, automatizaciones y exploración de datos."
+        "nombre": "ExoPlayer",
+        "icono": "FaPlay",
+        "color": "#4285F4",
+        "nota": "Tecnología de reproducción multimedia utilizada en Android."
       },
       {
         "nombre": "Git",
         "icono": "FaGitAlt",
         "color": "#F05032",
-        "nota": "Versionado y trabajo con repositorios propios y colaborativos."
-      },
-      {
-        "nombre": "Docker",
-        "icono": "FaDocker",
-        "color": "#2496ED",
-        "nota": "Para reproducir entornos y no depender de mi máquina."
-      },
-      {
-        "nombre": "AWS",
-        "icono": "FaAws",
-        "color": "#FF9900",
-        "nota": "Explorando despliegue y servicios en la nube."
+        "nota": "Control de versiones y evolución de mis proyectos."
       }
     ]
   }
